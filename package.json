@@ -1,12 +1,13 @@
 {
-  "name": "project",
+  "name": "memorix-game",
   "version": "1.0.0",
-  "description": "",
-  "main": "script.js",
+  "description": "Juego de memoria visual para niños",
+  "main": "index.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000"
   },
-  "keywords": [],
+  "keywords": ["memory", "game", "kids", "educational"],
   "author": "",
-  "license": "ISC"
+  "license": "MIT"
 }
