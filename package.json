@@ -4,7 +4,7 @@
   "description": "Juego de memoria visual para niños",
   "main": "index.html",
   "scripts": {
-    "dev": "python3 -m http.server 3000",
+    "dev": "node server.js",
     "start": "python3 -m http.server 3000"
   },
   "keywords": ["memory", "game", "kids", "educational"],
